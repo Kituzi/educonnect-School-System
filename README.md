@@ -21,4 +21,4 @@ Mount Kenya University
 
 ### Project Description
 
-EduConnect is a web-based prototype designed to improve communication between schools and parents by providing real-time access to student attendance, academic performance, behaviour records, medical records, fee information, and school announcements.
+EduConnect is a web-based prototype designed to improve communication between schools and parents by providing real-time access to student attendance, academic performance, behaviour records, medical records, fee information, and school announcements."# educonnect-School-System" 
